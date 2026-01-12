@@ -1,0 +1,29 @@
+{
+  "name": "online-polling-system",
+  "version": "1.0.0",
+  "description": "A professional online polling system for creating and managing polls",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o"
+  },
+  "keywords": [
+    "polling",
+    "voting",
+    "survey",
+    "feedback",
+    "web-app"
+  ],
+  "author": "PollPro Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/online-polling-system.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
