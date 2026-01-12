@@ -165,7 +165,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 📧 Contact
 
-For support, email support@pollpro.com or create an issue in the repository.
+Create an issue in the repository for support.
 
 ---
 
